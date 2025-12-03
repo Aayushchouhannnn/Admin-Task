@@ -39,7 +39,6 @@ npm run dev
 ## Assumptions
 
 - Mock API using MSW (no real backend required)
-- Any credentials accepted for login (client-side JWT)
 - Data persists in memory only (resets on refresh)
 - Only Read & Update operations (no Create/Delete)
 - 30 pre-seeded mock items
