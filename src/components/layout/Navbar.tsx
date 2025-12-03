@@ -52,16 +52,6 @@ export const Navbar = ({ onMenuClick }: NavbarProps) => {
             >
               <Menu className="w-6 h-6" />
             </button>
-
-            <div className="flex items-center gap-2">
-              <div className="lg:hidden flex items-center justify-center w-8 h-8 rounded-lg bg-primary-600 text-white font-bold text-sm">
-                IA
-              </div>
-              <h1 className="text-lg sm:text-xl font-bold text-secondary-900 dark:text-secondary-100">
-                <span className="hidden sm:inline">Items Admin</span>
-                <span className="sm:hidden">Admin</span>
-              </h1>
-            </div>
           </div>
 
           <div className="flex items-center gap-2 sm:gap-3">
@@ -96,7 +86,7 @@ export const Navbar = ({ onMenuClick }: NavbarProps) => {
                     onClick={handleLogoutClick}
                     className="w-full flex items-center gap-3 px-4 py-2 text-sm text-secondary-700 dark:text-secondary-300 hover:bg-secondary-50 dark:hover:bg-secondary-700 transition-colors duration-200"
                   >
-                    <LogOut className="w-4 h-4" />
+                    <LogOut className="h-4 w-4" />
                     <span>Logout</span>
                   </button>
                 </div>
@@ -115,7 +105,7 @@ export const Navbar = ({ onMenuClick }: NavbarProps) => {
         confirmText="Yes, Logout"
         cancelText="Cancel"
         variant="danger"
-        icon={<LogOut className="w-6 h-6" />}
+        icon={<LogOut className="h-8 w-8" />}
       />
     </header>
   );

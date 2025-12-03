@@ -85,7 +85,7 @@ export const Settings = () => {
                 Application
               </h3>
               <p className="mt-1 text-sm text-secondary-600 dark:text-secondary-400">
-                Items Admin Portal
+                Admin Portal
               </p>
             </div>
 

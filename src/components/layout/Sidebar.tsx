@@ -70,9 +70,9 @@ export const Sidebar = ({
               }`}
             >
               <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-primary-600 text-white font-bold text-sm">
-                IA
+                AP
               </div>
-              <h2 className="text-lg font-bold text-primary-600 dark:text-primary-400">
+              <h2 className="sm:text-[18px] text-lg font-bold text-primary-600 dark:text-primary-400">
                 Admin Portal
               </h2>
             </NavLink>

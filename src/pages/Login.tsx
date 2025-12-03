@@ -38,7 +38,7 @@ export const Login = () => {
         <div className="card p-8">
           <div className="text-center mb-8">
             <h1 className="text-3xl font-bold text-secondary-900 dark:text-secondary-100 mb-2">
-              Items Admin
+              Admin Portal
             </h1>
             <p className="text-secondary-600 dark:text-secondary-400">
               Sign in to your account

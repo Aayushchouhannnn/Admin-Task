@@ -1,4 +1,4 @@
-# Items Admin Portal
+# Admin Portal
 
 React admin portal with authentication, dashboard analytics, and items management.
 
@@ -16,16 +16,18 @@ React admin portal with authentication, dashboard analytics, and items managemen
 ## Setup/Run Instructions
 
 ```bash
-# 1. Install dependencies
+# 1. Clone the repository
+git clone <repository-url>
+cd Admin-Task
+
+# 2. Install dependencies
 npm install
 
-# 2. Initialize MSW (Mock Service Worker)
+# 3. Initialize MSW (Mock Service Worker)
 npx msw init public/ --save
 
-# 3. Start dev server (http://localhost:5173)
+# 4. Start dev server (http://localhost:5173)
 npm run dev
-
-
 ```
 
 **Login**: Use email/password (e.g., `ava@example.com` / `password123`)

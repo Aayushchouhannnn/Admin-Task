@@ -49,8 +49,7 @@ export const MainLayout = () => {
         <footer className="mt-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-5 border-t border-secondary-200 dark:border-secondary-700 bg-white dark:bg-secondary-800">
           <div className="max-w-7xl mx-auto">
             <p className="text-center text-xs sm:text-sm text-secondary-500 dark:text-secondary-400">
-              © {new Date().getFullYear()} Items Admin Portal. All rights
-              reserved.
+              © {new Date().getFullYear()} Admin Portal. All rights reserved.
             </p>
           </div>
         </footer>
